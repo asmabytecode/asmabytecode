@@ -18,8 +18,6 @@ I'm a full-stack developer: I work on both sides of a product, from the interfac
 - **Desktop and scripting:** Python, PySide6, SQLAlchemy
 - **Tooling:** Git, GitHub Actions, Vercel, Figma
 
-I like clean interfaces, local-first data and software that does one thing well.
-
 ## Projects
 
 <table>
@@ -47,8 +45,8 @@ I like clean interfaces, local-first data and software that does one thing well.
   </tr>
 </table>
 
-## Tools
+## Tech stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,nestjs,prisma,sqlite,vite,git,github,vercel,figma&theme=dark" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,html,css,react,nodejs,nestjs,express,tailwind,vite,prisma,sqlite,pnpm,vitest,docker,git,github,githubactions,vercel,figma,qt,cloudflare&theme=dark&perline=12" alt="Tech stack">
 </p>
