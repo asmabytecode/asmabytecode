@@ -11,7 +11,14 @@
 
 ## About
 
-I'm a full-stack developer. I build small, focused apps end to end: a desktop tracker, a community web app and a mobile-first skincare tool. I like clean interfaces, local-first data and software that does one thing well.
+I'm a full-stack developer: I work on both sides of a product, from the interface to the database and deployment.
+
+- **Frontend:** React, TypeScript, Vite, PWA, careful and accessible UI
+- **Backend:** NestJS, Node.js, Prisma, SQLite, REST APIs, auth and roles
+- **Desktop and scripting:** Python, PySide6, SQLAlchemy
+- **Tooling:** Git, GitHub Actions, Vercel, Figma
+
+I like clean interfaces, local-first data and software that does one thing well.
 
 ## Projects
 

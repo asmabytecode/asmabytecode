@@ -37,8 +37,8 @@
         <rect x="58" y="146" width="470" height="56" fill="#ff2e63" stroke="#111" stroke-width="5"/>
         <text x="74" y="188" font-size="38" fill="#fff" textLength="440" lengthAdjust="spacingAndGlyphs">FULL-STACK DEVELOPER</text>
       </g>
-      <text x="64" y="250" font-size="22" fill="#111" textLength="420" lengthAdjust="spacingAndGlyphs" stroke="#fff" stroke-width="6" paint-order="stroke">FRONTEND / BACKEND / DEPLOY!!</text>
-      <text x="64" y="250" font-size="22" fill="#111" textLength="420" lengthAdjust="spacingAndGlyphs">FRONTEND / BACKEND / DEPLOY!!</text>
+      <text x="64" y="250" font-size="22" fill="#111" textLength="420" lengthAdjust="spacingAndGlyphs" stroke="#fff" stroke-width="6" paint-order="stroke">REACT / NESTJS / PYTHON / TS</text>
+      <text x="64" y="250" font-size="22" fill="#111" textLength="420" lengthAdjust="spacingAndGlyphs">REACT / NESTJS / PYTHON / TS</text>
     </g>
     <g font-family="Impact, 'Arial Black', sans-serif" font-weight="900" fill="#111">
       <text x="1010" y="70" font-size="34" transform="rotate(10 1010 70)" stroke="#fff" stroke-width="6" paint-order="stroke">&lt;/&gt;</text>
