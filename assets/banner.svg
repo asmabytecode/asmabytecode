@@ -1,43 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="asma, developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="asma, full-stack developer, manga style banner">
   <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1117"/>
-      <stop offset="1" stop-color="#161b2e"/>
+    <pattern id="dots" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="5" cy="5" r="2.2" fill="#111"/>
+    </pattern>
+    <pattern id="dotsS" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(30)">
+      <circle cx="3.5" cy="3.5" r="1.1" fill="#111"/>
+    </pattern>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="1"/>
     </linearGradient>
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#8b5cf6"/>
-      <stop offset="0.55" stop-color="#3b82f6"/>
-      <stop offset="1" stop-color="#22d3ee"/>
-    </linearGradient>
-    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.6">
-      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.6">
-      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.25"/>
-      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="round"><rect width="1200" height="260" rx="18"/></clipPath>
+    <mask id="m"><rect width="1200" height="300" fill="url(#fade)"/></mask>
+    <clipPath id="panel"><rect x="8" y="8" width="1184" height="284" rx="4"/></clipPath>
+    <clipPath id="burst"><circle cx="860" cy="150" r="1000"/></clipPath>
   </defs>
-  <g clip-path="url(#round)">
-    <rect width="1200" height="260" fill="url(#bg)"/>
-    <rect width="1200" height="260" fill="url(#glow1)"/>
-    <rect width="1200" height="260" fill="url(#glow2)"/>
-    <g stroke="#ffffff" stroke-opacity="0.04">
-      <path d="M0 65H1200M0 130H1200M0 195H1200"/>
-      <path d="M200 0V260M400 0V260M600 0V260M800 0V260M1000 0V260"/>
+  <rect width="1200" height="300" fill="#fff"/>
+  <g clip-path="url(#panel)">
+    <rect width="1200" height="300" fill="#fff"/>
+    <rect width="1200" height="300" fill="url(#dots)" mask="url(#m)" opacity="0.55"/>
+    <g stroke="#111" stroke-linecap="round"><path d="M787 295L457 955" stroke-width="2.3"/><path d="M1033 235L1668 546" stroke-width="1.6"/><path d="M1038 218L1701 471" stroke-width="0.7"/><path d="M718 213L37 514" stroke-width="0.8"/><path d="M668 249L59 561" stroke-width="0.9"/><path d="M894 347L1011 1037" stroke-width="3.1"/><path d="M699 65L64 -269" stroke-width="3.1"/><path d="M1069 213L1722 410" stroke-width="1.4"/><path d="M958 276L1415 859" stroke-width="1.4"/><path d="M926 -0L1223 -673" stroke-width="2.1"/><path d="M744 12L282 -540" stroke-width="2.0"/><path d="M1003 209L1691 496" stroke-width="1.1"/><path d="M782 -17L479 -665" stroke-width="1.4"/><path d="M700 55L87 -311" stroke-width="1.4"/><path d="M917 -48L1108 -715" stroke-width="1.2"/><path d="M689 63L57 -256" stroke-width="2.9"/><path d="M838 -22L744 -743" stroke-width="3.1"/><path d="M995 274L1524 758" stroke-width="2.6"/><path d="M969 304L1380 885" stroke-width="0.7"/><path d="M756 -34L418 -634" stroke-width="2.1"/><path d="M984 27L1498 -484" stroke-width="2.4"/><path d="M697 40L114 -353" stroke-width="1.8"/><path d="M981 -40L1342 -610" stroke-width="1.8"/><path d="M780 17L398 -622" stroke-width="2.4"/><path d="M722 -33L318 -568" stroke-width="2.7"/><path d="M821 327L666 1029" stroke-width="2.3"/><path d="M1045 176L1751 277" stroke-width="1.0"/><path d="M975 254L1527 754" stroke-width="2.6"/><path d="M977 273L1479 804" stroke-width="1.6"/><path d="M968 37L1482 -501" stroke-width="1.8"/><path d="M650 83L3 -125" stroke-width="2.7"/><path d="M973 20L1451 -529" stroke-width="1.7"/><path d="M721 321L292 848" stroke-width="3.1"/><path d="M956 283L1385 881" stroke-width="1.2"/><path d="M880 338L954 1045" stroke-width="2.1"/><path d="M848 300L788 1047" stroke-width="1.7"/><path d="M727 293L247 809" stroke-width="3.1"/><path d="M790 -28L531 -688" stroke-width="2.2"/><path d="M791 12L457 -655" stroke-width="2.9"/><path d="M901 -66L1028 -734" stroke-width="2.7"/><path d="M718 264L158 713" stroke-width="0.9"/><path d="M757 34L262 -522" stroke-width="0.8"/><path d="M902 308L1091 1020" stroke-width="1.5"/><path d="M1002 199L1711 442" stroke-width="1.0"/><path d="M1004 257L1583 686" stroke-width="0.7"/><path d="M1000 9L1494 -489" stroke-width="1.0"/><path d="M857 328L847 1050" stroke-width="1.5"/><path d="M1016 302L1505 778" stroke-width="3.2"/><path d="M676 190L-20 341" stroke-width="0.8"/><path d="M1002 256L1581 689" stroke-width="1.3"/><path d="M937 7L1288 -642" stroke-width="0.7"/><path d="M1043 92L1718 -123" stroke-width="1.0"/><path d="M713 109L-7 -91" stroke-width="2.0"/><path d="M1077 120L1752 29" stroke-width="2.4"/><path d="M847 329L797 1048" stroke-width="1.0"/><path d="M886 -41L984 -741" stroke-width="2.6"/><path d="M779 297L428 940" stroke-width="2.7"/><path d="M1077 129L1756 65" stroke-width="2.7"/><path d="M947 -40L1235 -668" stroke-width="1.2"/><path d="M683 130L-34 50" stroke-width="0.7"/><path d="M1030 180L1746 307" stroke-width="1.3"/><path d="M780 -62L542 -692" stroke-width="1.8"/><path d="M1071 62L1690 -197" stroke-width="3.1"/><path d="M749 276L266 826" stroke-width="1.2"/><path d="M915 307L1156 1000" stroke-width="2.2"/><path d="M1036 23L1589 -378" stroke-width="1.8"/><path d="M737 -25L345 -588" stroke-width="0.8"/><path d="M741 -39L381 -612" stroke-width="2.6"/><path d="M860 -38L861 -750" stroke-width="1.1"/><path d="M903 -21L1079 -723" stroke-width="2.7"/><path d="M1039 118L1746 -9" stroke-width="1.6"/><path d="M1056 82L1710 -145" stroke-width="1.0"/><path d="M973 266L1488 794" stroke-width="3.0"/><path d="M916 -2L1173 -694" stroke-width="2.7"/><path d="M1061 125L1753 39" stroke-width="1.5"/><path d="M707 102L2 -121" stroke-width="0.6"/><path d="M1059 113L1745 -14" stroke-width="2.0"/><path d="M1029 75L1683 -215" stroke-width="2.9"/><path d="M937 2L1274 -649" stroke-width="1.3"/><path d="M815 313L620 1017" stroke-width="2.1"/><path d="M849 333L807 1048" stroke-width="0.9"/><path d="M1011 54L1620 -332" stroke-width="1.8"/><path d="M667 39L81 -300" stroke-width="1.7"/><path d="M1025 56L1642 -295" stroke-width="2.0"/><path d="M710 128L-30 18" stroke-width="1.7"/><path d="M921 287L1227 972" stroke-width="2.7"/><path d="M948 316L1282 945" stroke-width="2.5"/><path d="M695 89L16 -163" stroke-width="1.9"/><path d="M660 77L14 -157" stroke-width="0.9"/><path d="M702 87L24 -183" stroke-width="1.3"/></g>
+    <circle cx="860" cy="150" r="165" fill="#fff"/>
+    <circle cx="860" cy="150" r="165" fill="url(#dotsS)" opacity="0.5"/>
+    <circle cx="860" cy="150" r="165" fill="none" stroke="#111" stroke-width="5"/>
+    <g transform="translate(860 150)">
+      <rect x="-105" y="-70" width="210" height="130" rx="8" fill="#fff" stroke="#111" stroke-width="5"/>
+      <rect x="-90" y="-55" width="180" height="100" rx="3" fill="#111"/>
+      <path d="M-70 -32l16 12-16 12" fill="none" stroke="#ff2e63" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M-40 -2h40" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+      <path d="M-70 18h90M-70 34h55" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity="0.75"/>
+      <path d="M-125 60h250l-22 18h-206z" fill="#fff" stroke="#111" stroke-width="5" stroke-linejoin="round"/>
     </g>
-    <g transform="translate(980 40)" opacity="0.9">
-      <path d="M60 0 L120 40 L100 140 L20 140 L0 40 Z" fill="none" stroke="url(#brand)" stroke-width="3">
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
-      </path>
-      <path d="M60 0 L60 140 M0 40 L120 40" stroke="url(#brand)" stroke-width="1.5" opacity="0.5">
-        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
-      </path>
+    <g font-family="Impact, 'Arial Black', Haettenschweiler, sans-serif" font-weight="900">
+      <text x="62" y="122" font-size="104" fill="#111" textLength="235" lengthAdjust="spacingAndGlyphs" transform="rotate(-3 62 122)" stroke="#fff" stroke-width="10" paint-order="stroke">ASMA</text>
+      <text x="62" y="122" font-size="104" fill="#111" textLength="235" lengthAdjust="spacingAndGlyphs" transform="rotate(-3 62 122)">ASMA</text>
+      <g transform="rotate(-3 62 190)">
+        <rect x="58" y="146" width="470" height="56" fill="#ff2e63" stroke="#111" stroke-width="5"/>
+        <text x="74" y="188" font-size="38" fill="#fff" textLength="440" lengthAdjust="spacingAndGlyphs">FULL-STACK DEVELOPER</text>
+      </g>
+      <text x="64" y="250" font-size="22" fill="#111" textLength="420" lengthAdjust="spacingAndGlyphs" stroke="#fff" stroke-width="6" paint-order="stroke">FRONTEND / BACKEND / DEPLOY!!</text>
+      <text x="64" y="250" font-size="22" fill="#111" textLength="420" lengthAdjust="spacingAndGlyphs">FRONTEND / BACKEND / DEPLOY!!</text>
     </g>
-    <text x="70" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="url(#brand)">asma</text>
-    <text x="72" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#c9d1d9">Building small, focused apps</text>
-    <text x="72" y="206" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8b949e">desktop · web · mobile-first · local-first data</text>
-    <rect x="70" y="222" width="140" height="4" rx="2" fill="url(#brand)"/>
+    <g font-family="Impact, 'Arial Black', sans-serif" font-weight="900" fill="#111">
+      <text x="1010" y="70" font-size="34" transform="rotate(10 1010 70)" stroke="#fff" stroke-width="6" paint-order="stroke">&lt;/&gt;</text>
+      <text x="1030" y="248" font-size="40" fill="#ff2e63" transform="rotate(-8 1030 248)" stroke="#111" stroke-width="2" paint-order="stroke">SHIP IT!</text>
+    </g>
   </g>
+  <rect x="8" y="8" width="1184" height="284" rx="4" fill="none" stroke="#111" stroke-width="6"/>
 </svg>

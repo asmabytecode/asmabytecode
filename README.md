@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="asma, building small, focused apps" width="100%">
+  <img src="assets/banner.svg" alt="asma, full-stack developer" width="100%">
 </p>
 
 <p align="center">
@@ -11,7 +11,7 @@
 
 ## About
 
-I build small, focused apps: a desktop tracker, a community web app and a mobile-first skincare tool. I like clean interfaces, local-first data and software that does one thing well.
+I'm a full-stack developer. I build small, focused apps end to end: a desktop tracker, a community web app and a mobile-first skincare tool. I like clean interfaces, local-first data and software that does one thing well.
 
 ## Projects
 
@@ -44,15 +44,4 @@ I build small, focused apps: a desktop tracker, a community web app and a mobile
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,ts,js,react,nodejs,nestjs,prisma,sqlite,vite,git,github,vercel,figma&theme=dark" alt="Tech stack">
-</p>
-
-## Activity
-
-<p align="center">
-  <img height="170" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=asmabytecode&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6&icon_color=22d3ee&include_all_commits=true">
-  <img height="170" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=asmabytecode&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=8b5cf6">
-</p>
-
-<p align="center">
-  <img alt="Contribution streak" src="https://streak-stats.demolab.com?user=asmabytecode&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=22d3ee&currStreakLabel=22d3ee">
 </p>
