@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="asma, developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="1" stop-color="#161b2e"/>
+    </linearGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="0.55" stop-color="#3b82f6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="0.15" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="0.9" cy="0.9" r="0.6">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <clipPath id="round"><rect width="1200" height="260" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#round)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#glow1)"/>
+    <rect width="1200" height="260" fill="url(#glow2)"/>
+    <g stroke="#ffffff" stroke-opacity="0.04">
+      <path d="M0 65H1200M0 130H1200M0 195H1200"/>
+      <path d="M200 0V260M400 0V260M600 0V260M800 0V260M1000 0V260"/>
+    </g>
+    <g transform="translate(980 40)" opacity="0.9">
+      <path d="M60 0 L120 40 L100 140 L20 140 L0 40 Z" fill="none" stroke="url(#brand)" stroke-width="3">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
+      </path>
+      <path d="M60 0 L60 140 M0 40 L120 40" stroke="url(#brand)" stroke-width="1.5" opacity="0.5">
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 -8;0 0" dur="5s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="70" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="url(#brand)">asma</text>
+    <text x="72" y="168" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="26" fill="#c9d1d9">Building small, focused apps</text>
+    <text x="72" y="206" font-family="Consolas, Menlo, monospace" font-size="18" fill="#8b949e">desktop · web · mobile-first · local-first data</text>
+    <rect x="70" y="222" width="140" height="4" rx="2" fill="url(#brand)"/>
+  </g>
+</svg>
